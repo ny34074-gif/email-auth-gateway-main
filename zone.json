@@ -1,0 +1,31 @@
+{
+  "example.lab": {
+    "TXT": [
+      "v=spf1 ip4:203.0.113.10 -all"
+    ],
+    "A": [
+      "203.0.113.10"
+    ],
+    "MX": [
+      [
+        10,
+        "mail.example.lab"
+      ]
+    ]
+  },
+  "mail.example.lab": {
+    "A": [
+      "203.0.113.10"
+    ]
+  },
+  "s1._domainkey.example.lab": {
+    "TXT": [
+      "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxrVBe94U5y4W/GbhOvZVK+4ynGmK+PdXyWksm77RhMwB6bkmBZjjDIY2UlRNDHku2ymuktNsuRNxtsnnk0FA15WWEbtPHu7jbOrQPxELm/p+Qo76h8aQvX1ADznhz9upleqWm6/5p0574Ar3RGmcl+Oi25QeyGpLKPAL3CysdMQNYoW4Hhf37n7mdjtTFJbvZSMp5oi/Koa4vo5x9M30CibA9xBUhmrmf0cvewv+LGd+ihdOEmpa1562zobzldKkHFE5092uPTz19lltVOcgCnEKmL/Qpdg9d1l4F40rRkPMfyV5gPlc75iFEnS7FAyBXLh+tp1ehHKpAnUXZum0zQIDAQAB"
+    ]
+  },
+  "_dmarc.example.lab": {
+    "TXT": [
+      "v=DMARC1; p=none; adkim=r; aspf=r; pct=100; rua=mailto:dmarc@example.lab"
+    ]
+  }
+}

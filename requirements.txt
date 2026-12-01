@@ -1,0 +1,9 @@
+dkimpy
+pyspf
+dnspython
+cryptography
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
